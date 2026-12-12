@@ -1,6 +1,6 @@
 # Beyond Rigid Guidelines: Learning the Nuance of Real-World Breast Cancer Imaging Surveillance
 
-This repository accompanies the manuscript **Beyond Rigid Guidelines: Learning the Nuance of Real-World Breast Cancer Imaging Surveillance**. It contains the preprocessing, baseline, model-training, evaluation, aggregation, and plotting code used for the manuscript, together with non-patient-level aggregate results.
+This repository accompanies the manuscript **[Beyond Rigid Guidelines: Learning the Nuance of Real-World Breast Cancer Imaging Surveillance](https://openreview.net/forum?id=k4dlcSXr12)**. It contains the preprocessing, baseline, model-training, evaluation, aggregation, and plotting code used for the manuscript, together with non-patient-level aggregate results.
 
 The data source is **ConcertAI RWD360**, a licensed real-world oncology database. The underlying clinical data and derived patient-level datasets cannot be shared under the data license. This repository provides model-implementation and analysis scripts, input schemas, selected hyperparameters, and manuscript-level aggregate results. Users must obtain their own authorized data access to run preprocessing, training, and patient-level evaluation. See [Data availability](DATA_AVAILABILITY.md).
 
